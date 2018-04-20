@@ -2,7 +2,7 @@
   <h1>Tutor for Tutor</h1>
   <div id="introduction">
     <h2>About Tutor for Tutor</h2>
-    <p>Tutor for Tutor is an app that lets <em>students</em> tutor other student in a subject that they might be  stuggling in
+    <p>Tutor for Tutor is an app that lets <em>students</em> tutor other student in a subject that they might be  struggling in. People from all around the world can use this app, and if the student you are working speaks in a different language, the text will automatically be translated into your preferred language.
     <h3>Species</h3>
     <ul>
       <li>Arctos</li>
