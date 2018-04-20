@@ -3,7 +3,8 @@
   <div id="introduction">
     <h2>About Tutor for Tutor</h2>
     <p>Tutor for Tutor is an app that lets <em>students</em> tutor other student in a subject that they might be  struggling in. People from all around the world can use this app, and if the student you are working speaks in a different language, the text will automatically be translated into your preferred language.</p>
-    <h3>Platforms</h3>
+    
+<h3>Platforms</h3>
     <ul>
       <li>App Store</li>
       <li>Android Store</li>
