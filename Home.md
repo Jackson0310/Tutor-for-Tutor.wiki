@@ -20,7 +20,6 @@
       <li>This app will not only allow to message your fellow student but will also let you live video chat as well! Great thing about this is while you are video chatting if your fellow student speaks in a different language you can turn on subtitles which will allow you to understand what they are trying to say.</li>
       <li>If you are tutoring more than 1 student, well you are in luck with this app! You can now do Video chat calls with up to 5 other student, this allows those students that are struggling in the same subject to work as a group with a tutor or 2.</li>
     </ul>
-
   </div>
     <img src="https://images.theconversation.com/files/66794/original/image-20141209-32156-7fef5i.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=926&fit=clip" alt="A
   </div>
