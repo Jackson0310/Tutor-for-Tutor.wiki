@@ -22,8 +22,6 @@
     </ul>
 
   </div>
-  <div id="media">
-    <h2>Media</h2>
     <img src="https://images.theconversation.com/files/66794/original/image-20141209-32156-7fef5i.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=926&fit=clip" alt="A
   </div>
 </body>
