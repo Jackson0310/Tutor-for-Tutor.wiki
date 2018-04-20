@@ -21,7 +21,7 @@
     <h2>Habitat</h2>
     <h3>Countries with Large Brown Bear Populations</h3>
     <ul>
-      <li>Russia</li>
+      <li>This app will not only allow to message your fellow student but will also let you live video chat as well! Great thing about this is while you are video chatting if your fellow student speaks in a different language you can turn on subtitles which will allow you to understand what they are trying to say.</li>
       <li>United States</li>
       <li>Canada</li>
     </ul>
