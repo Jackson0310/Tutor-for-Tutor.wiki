@@ -21,9 +21,6 @@
       <li>If you are tutoring more than 1 student, well you are in luck with this app! You can now do Video chat calls with up to 5 other student, this allows those students that are struggling in the same subject to work as a group with a tutor or 2.</li>
       <li>Canada</li>
     </ul>
-
-<img src="attachment_95334749.png" alt="A
-
     <h3>Countries with Small Brown Bear Populations</h3>
     <p>Some countries with smaller brown bear populations include Armenia, Belarus, Bulgaria, China, Finland, France, Greece, India, Japan, Nepal, Poland, Romania, Slovenia, Turkmenistan, and Uzbekistan.</p>
   </div>
