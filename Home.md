@@ -26,7 +26,8 @@
   </div>
   <div id="media">
     <h2>Media</h2>
-    <img src="http://theconversation.com/hiring-a-tutor-may-have-short-term-gains-but-long-term-losses-35202" alt="A
+    <img src="https://images.theconversation.com/files/66794/original/image-20141209-32156-7fef5i.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=926&fit=clip" alt="A
     </video>
   </div>
 </body>
+https://images.theconversation.com/files/66794/original/image-20141209-32156-7fef5i.jpg?ixlib=rb-1.1.0&q=45&auto=format&w=926&fit=clip
