@@ -12,8 +12,9 @@
     </ul>
       <img src="http://computertechsreno.com/wp-content/uploads/2014/02/computer-tablet-phone_0.jpg" alt="A
     <h3>Features</h3>
-    <ol>
+    <ul>
     <li>This app will not only allow to message your fellow student but will also let you live video chat as well! Great thing about this is while you are video chatting if your fellow student speaks in a different language you can turn on subtitles which will allow you to understand what they are trying to say.</li>
+    </ul>
   </div>
   <div id="habitat">
     <h2>Habitat</h2>
