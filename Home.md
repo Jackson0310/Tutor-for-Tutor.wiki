@@ -10,7 +10,7 @@
       <li>PC</li>
       <li>Mac</li>
     </ul>
-      <img src="http://computertechsreno.com/" alt="A
+      <img src="http://computertechsreno.com/wp-content/uploads/2014/02/computer-tablet-phone_0.jpg" alt="A
     <h3>Features</h3>
     <p>Brown bears are not always completely brown. Some can be reddish or yellowish. They have very large, curved claws and huge paws. Male brown bears are often 30% larger than female brown bears. They can range from 5 feet to 9 feet from head to toe.</p>
   </div>
