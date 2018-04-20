@@ -15,10 +15,10 @@
     
   <div id="features">
     <h2>Features</h2>
-    <h3>Countries with Large Brown Bear Populations</h3>
+    <h3>Video chat and auto subtitles!</h3>
     <ul>
       <li>This app will not only allow to message your fellow student but will also let you live video chat as well! Great thing about this is while you are video chatting if your fellow student speaks in a different language you can turn on subtitles which will allow you to understand what they are trying to say.</li>
-      <li>United States</li>
+      <li>If you are tutoring more than 1 student, well you are in luck with this app! You can now do Video chat calls with up to 5 other student, this allows those students that are struggling in the same subject to work as a group with a tutor or 2.</li>
       <li>Canada</li>
     </ul>
     <h3>Countries with Small Brown Bear Populations</h3>
