@@ -26,7 +26,7 @@
   </div>
   <div id="media">
     <h2>Media</h2>
-    <img src="https://s3.amazonaws.com/codecademy-content/courses/web-101/web101-image_brownbear.jpg" alt="A
+    <img src="http://theconversation.com/hiring-a-tutor-may-have-short-term-gains-but-long-term-losses-35202" alt="A
     </video>
   </div>
 </body>
